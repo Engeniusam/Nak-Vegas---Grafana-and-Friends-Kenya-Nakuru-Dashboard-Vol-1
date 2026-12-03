@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #004526;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #1B5E3A;
+  --color-on-primary-container: #92D5A8;
+  --color-secondary: #845400;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FEAA24;
+  --color-on-secondary-container: #3B2200;
+  --color-tertiary: #662731;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #823D47;
+  --color-on-tertiary-container: #FFD9DC;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-success: #1B5E3A;
+  --color-on-success: #FFFFFF;
+  --color-warning: #845400;
+  --color-on-warning: #FFFFFF;
+  --color-background: #F8FAF4;
+  --color-on-background: #191C19;
+  --color-surface: #F8FAF4;
+  --color-surface-dim: #D8DBD5;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F2F4EF;
+  --color-surface-container: #ECEFE9;
+  --color-surface-container-high: #E6E9E3;
+  --color-surface-container-highest: #E1E3DE;
+  --color-on-surface: #191C19;
+  --color-surface-variant: #DCE5DB;
+  --color-on-surface-variant: #404942;
+  --color-outline: #707971;
+  --color-outline-variant: #C0C9BF;
+  --color-inverse-surface: #2E312E;
+  --color-inverse-on-surface: #EFF2EC;
+  --color-inverse-primary: #92D5A8;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Instrument Sans", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-label: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

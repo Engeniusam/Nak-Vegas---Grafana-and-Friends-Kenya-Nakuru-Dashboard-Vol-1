@@ -1,0 +1,891 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nak Vegas — Explore Nakuru, Kenya</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004526',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1B5E3A',
+        'on-primary-container': '#92D5A8',
+        'secondary': '#845400',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FEAA24',
+        'on-secondary-container': '#3B2200',
+        'tertiary': '#662731',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#823D47',
+        'on-tertiary-container': '#FFD9DC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#1B5E3A',
+        'on-success': '#FFFFFF',
+        'warning': '#845400',
+        'on-warning': '#FFFFFF',
+        'background': '#F8FAF4',
+        'on-background': '#191C19',
+        'surface': '#F8FAF4',
+        'surface-dim': '#D8DBD5',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F2F4EF',
+        'surface-container': '#ECEFE9',
+        'surface-container-high': '#E6E9E3',
+        'surface-container-highest': '#E1E3DE',
+        'on-surface': '#191C19',
+        'surface-variant': '#DCE5DB',
+        'on-surface-variant': '#404942',
+        'outline': '#707971',
+        'outline-variant': '#C0C9BF',
+        'inverse-surface': '#2E312E',
+        'inverse-on-surface': '#EFF2EC',
+        'inverse-primary': '#92D5A8',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- App Shell Header -->
+  <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Mark -->
+      <a href="#explore" class="flex items-center gap-gutter-sm shrink-0" data-faro-event="nav_brand_click">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">explore</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-surface leading-none" data-design-text-token="title-md">Nak Vegas</span>
+          <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Nakuru · Rift Valley</span>
+        </div>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xs">
+        <a href="#explore" aria-current="page" class="px-3 py-2 rounded bg-primary text-on-primary font-label text-label-md" data-faro-event="nav_click" data-faro-page="explore">
+          <span data-design-text-token="label-md">Explore</span>
+        </a>
+        <a href="#attractions" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change" data-faro-event="nav_click" data-faro-page="attractions">
+          <span data-design-text-token="label-md">Attractions</span>
+        </a>
+        <a href="#food-nightlife" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change" data-faro-event="nav_click" data-faro-page="food-nightlife">
+          <span data-design-text-token="label-md">Food &amp; Nightlife</span>
+        </a>
+        <a href="#nature-wildlife" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change" data-faro-event="nav_click" data-faro-page="nature-wildlife">
+          <span data-design-text-token="label-md">Nature &amp; Wildlife</span>
+        </a>
+        <a href="#events" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change" data-faro-event="nav_click" data-faro-page="events">
+          <span data-design-text-token="label-md">Events</span>
+        </a>
+        <a href="#travel-guides" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change" data-faro-event="nav_click" data-faro-page="travel-guides">
+          <span data-design-text-token="label-md">Travel Guides</span>
+        </a>
+      </nav>
+
+      <!-- Global Actions -->
+      <div class="flex items-center gap-gutter-sm">
+        <button id="saved-itinerary-btn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" data-faro-event="open_saved_itinerary" class="shrink-0 inline-flex items-center gap-gutter-xs px-3 py-2 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">bookmark</span>
+          <span data-design-text-token="label-md">Saved (<span id="saved-count" class="tabular-nums">2</span>)</span>
+        </button>
+
+        <button id="mobile-nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest text-on-surface">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-menu" class="hidden lg:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm">
+      <nav aria-label="Mobile navigation" class="grid grid-cols-2 gap-gutter-xs">
+        <a href="#explore" class="px-3 py-2 rounded bg-primary text-on-primary font-label text-label-md">Explore</a>
+        <a href="#attractions" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Attractions</a>
+        <a href="#food-nightlife" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Food &amp; Nightlife</a>
+        <a href="#nature-wildlife" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Nature &amp; Wildlife</a>
+        <a href="#events" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Events</a>
+        <a href="#travel-guides" class="px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Travel Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero & Discovery Search -->
+    <section class="relative bg-inverse-surface overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLAhvaOjrdapMzMkLStyb_ksdkV_iP0VQg4xsU--6I_qC-qSnr_PJHl5fUkZa2riFBBgyyTBuRR0TCfDQSJDwqi4-WJ-54LHRPKDczjG3PYhAkLyJJus8EBBCKMkZbOpnBaUghC5UhZn-VNgwCx0BBm2IsEciMYC3rB-MADOrX5T7RSrz_v3mXWZFgDs_RKtPJSz2_26gL-QkNYe1PoKZ2-c5CgaFh4uvcWYica6Ngf1sxPvKQ4L031PUg" alt="Flamingos and acacia woodlands along Lake Nakuru National Park at golden hour" class="w-full h-80 lg:h-96 object-cover opacity-80">
+      <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+      <div class="relative max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-xl lg:py-section flex flex-col justify-end min-h-[320px] lg:min-h-[384px] gap-gutter-md -mt-80 lg:-mt-96">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <span class="inline-flex items-center self-start gap-gutter-xs px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-label-md" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-sm">Nakuru County · 1,850m Elevation</span>
+          </span>
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
+            Discover Nakuru, the Rift&#39;s Vibrant Heart
+          </h1>
+          <p class="font-body text-body-lg text-inverse-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+            From flamingo-lined soda lakes and volcanic craters to historic castles and late-night nyama choma terraces.
+          </p>
+        </div>
+
+        <!-- Searchbar Component -->
+        <form id="hero-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center w-full max-w-2xl bg-surface-container-lowest border border-outline-variant rounded-md p-1.5">
+          <span class="material-symbols-outlined text-on-surface-variant pl-3 pr-2 text-headline-sm" aria-hidden="true">search</span>
+          <input id="destination-search" type="search" aria-label="Search Nakuru destinations" placeholder="Search Lake Nakuru, Menengai Crater, Lord Egerton, nyama choma..." class="flex-1 bg-transparent border-none font-body text-body-md text-on-surface placeholder:text-outline focus:ring-0 py-2">
+          <button type="submit" aria-label="Submit search" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container">
+            <span data-design-text-token="label-lg">Search</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Category Filter Rail + Trending Strip -->
+    <section class="bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <!-- Filter Chips -->
+          <div id="category-filters" role="group" aria-label="Filter by category" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">All Nakuru</span>
+            </button>
+            <button type="button" data-filter="Nature &amp; Wildlife" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+              <span class="material-symbols-outlined text-label-lg text-primary" aria-hidden="true">forest</span>
+              <span data-design-text-token="label-md">Nature &amp; Wildlife</span>
+            </button>
+            <button type="button" data-filter="Attractions &amp; Heritage" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+              <span class="material-symbols-outlined text-label-lg text-tertiary" aria-hidden="true">museum</span>
+              <span data-design-text-token="label-md">Attractions &amp; Heritage</span>
+            </button>
+            <button type="button" data-filter="Food &amp; Nightlife" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+              <span class="material-symbols-outlined text-label-lg text-secondary" aria-hidden="true">nightlife</span>
+              <span data-design-text-token="label-md">Food &amp; Nightlife</span>
+            </button>
+            <button type="button" data-filter="Hotels &amp; Stays" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+              <span class="material-symbols-outlined text-label-lg text-primary" aria-hidden="true">hotel</span>
+              <span data-design-text-token="label-md">Hotels &amp; Stays</span>
+            </button>
+          </div>
+
+          <!-- Trending Pill -->
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-label-md text-secondary" aria-hidden="true">local_fire_department</span>
+              <span>Trending: Baboon Cliff Sunset &amp; Menengai Hike</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Discovery Grid + Sticky Interactive Map -->
+    <section class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+      <!-- Toolbar -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+            Curated Nakuru Destinations
+          </h2>
+          <p id="results-summary" class="font-body text-body-md text-on-surface-variant mt-1" data-design-text-token="body-md">
+            Showing 8 verified spots across Nakuru City, Lake Nakuru, and Elementaita.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <label for="sort-select" class="font-label text-label-md text-on-surface-variant">Sort by</label>
+          <select id="sort-select" class="rounded border border-outline-variant bg-surface-container-lowest px-3 py-1.5 font-label text-label-md text-on-surface focus:border-primary focus:ring-0">
+            <option value="featured">Trending &amp; Popular</option>
+            <option value="rating">Highest Rated</option>
+            <option value="distance">Nearest to CBD</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 12-Column Split: 7 Cols Cards + 5 Cols Sticky Map -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Left: Destination Cards Grid -->
+        <div id="destinations-grid" class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Cards rendered by inline script from structured dataset -->
+        </div>
+
+        <!-- Right: Sticky Interactive Rift Valley Map & Nearby Panel -->
+        <aside class="lg:col-span-5 lg:sticky lg:top-20 flex flex-col gap-gutter-md">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
+            <div class="px-4 py-3 border-b border-outline-variant flex items-center justify-between bg-surface-container-low">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">map</span>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Nakuru Map</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0.3031° S, 36.0800° E</span>
+            </div>
+
+            <!-- Vector Map Surface -->
+            <div class="relative bg-surface-container h-80 overflow-hidden" id="interactive-map">
+              <svg viewBox="0 0 500 340" class="w-full h-full" role="img" aria-label="Interactive map of Nakuru attractions">
+                <!-- Terrain & Roads -->
+                <rect width="500" height="340" fill="#ECEFE9"></rect>
+                <!-- Menengai Crater Rim -->
+                <ellipse cx="220" cy="65" rx="68" ry="34" fill="#DCE5DB" stroke="#707971" stroke-width="1.5" stroke-dasharray="4 3"></ellipse>
+                <text x="220" y="48" text-anchor="middle" fill="#404942" font-size="10" font-family="Instrument Sans, sans-serif" font-weight="600">MENENGAI CALDERA</text>
+                <!-- Lake Nakuru -->
+                <path d="M165,180 C190,155 245,165 260,200 C275,245 250,295 210,305 C175,310 145,270 155,220 Z" fill="#92D5A8" opacity="0.55" stroke="#1B5E3A" stroke-width="1.5"></path>
+                <text x="208" y="242" text-anchor="middle" fill="#004526" font-size="11" font-family="Playfair Display, serif" font-weight="700">Lake Nakuru</text>
+                <!-- Lake Elementaita -->
+                <path d="M390,235 C415,225 450,240 460,275 C465,305 430,320 400,308 C375,295 372,250 390,235 Z" fill="#92D5A8" opacity="0.55" stroke="#1B5E3A" stroke-width="1.5"></path>
+                <text x="418" y="280" text-anchor="middle" fill="#004526" font-size="10" font-family="Playfair Display, serif" font-weight="700">Elementaita</text>
+                <!-- Nakuru–Nairobi A104 Highway -->
+                <path d="M25,130 Q150,145 240,140 T485,220" fill="none" stroke="#C0C9BF" stroke-width="5"></path>
+                <path d="M25,130 Q150,145 240,140 T485,220" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 4"></path>
+                <!-- CBD Hub -->
+                <circle cx="235" cy="138" r="14" fill="#FEAA24" opacity="0.35"></circle>
+                <text x="235" y="126" text-anchor="middle" fill="#191C19" font-size="10" font-family="Source Code Pro, monospace" font-weight="600">NAKURU CBD</text>
+              </svg>
+
+              <!-- Interactive Map Pins Container -->
+              <div id="map-pins-layer" class="absolute inset-0"></div>
+            </div>
+
+            <!-- Selected Pin Inspector -->
+            <div id="map-inspector" class="p-4 border-t border-outline-variant bg-surface-container-lowest">
+              <!-- Populated dynamically by active pin -->
+            </div>
+          </div>
+
+          <!-- Nearby Attractions Quick List -->
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Nearby Attractions</h3>
+              <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">From selected spot</span>
+            </div>
+            <ul id="nearby-list" class="flex flex-col gap-gutter-sm">
+              <!-- Populated dynamically -->
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Recommended Itineraries -->
+    <section class="bg-surface-container-low border-t border-outline-variant py-gutter-xl lg:py-section">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Recommended Nakuru Itineraries
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant mt-1" data-design-text-token="body-md">
+              Time-tested routes combining wildlife drives, Rift viewpoints, and evening dining.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-surface-container-lowest border border-outline-variant rounded-md p-5 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-sm bg-surface-variant text-on-surface-variant font-mono text-mono-sm" data-design-text-token="mono-sm">FULL DAY · 06:00 START</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">3 stops</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Dawn Safari &amp; Crater Rim</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Enter Lake Nakuru Main Gate at sunrise for rhino sightings, climb to Baboon Cliff, then head north to Menengai Crater by 15:00.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Best for wildlife &amp; views</span>
+              <button type="button" onclick="selectItinerary(&#39;Dawn Safari &amp; Crater Rim&#39;)" class="px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Route</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-surface-container-lowest border border-outline-variant rounded-md p-5 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-sm bg-surface-variant text-on-surface-variant font-mono text-mono-sm" data-design-text-token="mono-sm">HALF DAY · 09:00 START</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">3 stops</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Castles &amp; Prehistoric Rift</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Tour the 52-room Lord Egerton Castle in Ngata, explore Iron Age ruins at Hyrax Hill Museum, and finish at Kariandusi Museum.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Best for history buffs</span>
+              <button type="button" onclick="selectItinerary(&#39;Castles &amp; Prehistoric Rift&#39;)" class="px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Route</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-surface-container-lowest border border-outline-variant rounded-md p-5 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">EVENING · 17:00 START</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">3 stops</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Nak Vegas Sundowners</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Catch golden hour by Lake Elementaita, dine on sizzling nyama choma along Kenyatta Avenue, and enjoy live DJ sets in Milimani.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Best for nightlife &amp; food</span>
+              <button type="button" onclick="selectItinerary(&#39;Nak Vegas Sundowners&#39;)" class="px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Route</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Destination Detail & Visitor Tips Modal -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-scrim/60 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-lg max-w-2xl w-full overflow-hidden">
+      <div class="relative h-56 bg-surface-container">
+        <img id="modal-img" src alt class="w-full h-full object-cover">
+        <button id="modal-close" type="button" aria-label="Close destination details" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="absolute top-3 right-3 inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-6 flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div>
+            <span id="modal-category" class="font-label text-label-sm text-primary uppercase"></span>
+            <h3 id="modal-title" class="font-headline text-headline-md text-on-surface mt-0.5"></h3>
+            <p id="modal-meta" class="font-mono text-mono-sm text-on-surface-variant mt-1 tabular-nums"></p>
+          </div>
+          <span id="modal-rating" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums"></span>
+        </div>
+        <p id="modal-desc" class="font-body text-body-md text-on-surface-variant text-pretty"></p>
+        <div class="bg-surface-container-low border border-outline-variant rounded p-4">
+          <div class="flex items-center gap-gutter-xs text-primary font-label text-label-md mb-1">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tips_and_updates</span>
+            <span>Insider Visitor Tip</span>
+          </div>
+          <p id="modal-tip" class="font-body text-body-md text-on-surface"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Shell Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant py-gutter-lg">
+    <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-page-margin flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-headline text-title-md text-on-surface shrink-0" data-design-text-token="title-md">Nak Vegas</span>
+        <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Nakuru City &amp; Rift Valley Discovery Guide</span>
+      </div>
+      <div class="flex items-center gap-gutter-md font-mono text-mono-sm text-on-surface-variant">
+        <span data-faro-hook="grafana-faro-ready">RUM Telemetry Ready</span>
+        <span>·</span>
+        <span>Nakuru, Kenya</span>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="ff105e057513092d===../../images/hero_lake_nakuru.jpg|||aca47dcfaf2b553f===../../images/dest_menengai_crater.jpg|||8a1b0b32ac16ba5d===../../images/dest_lord_egerton.jpg|||35a7dedbbb6b7e8b===../../images/dest_hyrax_hill.jpg|||701d23c2ebcc75c7===../../images/dest_kariandusi.jpg|||e3dd4c0c202d1f10===../../images/dest_lake_elementaita.jpg|||f392b18b1bdf2aba===../../images/dest_nakuru_nightlife.jpg|||411fab3b4a164edd===../../images/dest_sarova_woodlands.jpg">
+    // Structured Grafana Faro-ready telemetry bus (no external SDK required until instrumented)
+    window.NakVegasTelemetry = {
+      events: [],
+      track: function (eventName, attributes) {
+        const entry = {
+          event: eventName,
+          timestamp: new Date().toISOString(),
+          attributes: attributes || {}
+        };
+        this.events.push(entry);
+        // Hook for future window.faro?.api?.pushEvent(eventName, attributes)
+      }
+    };
+
+    const destinations = [
+      {
+        id: 'lake-nakuru',
+        name: 'Lake Nakuru National Park',
+        category: 'Nature & Wildlife',
+        rating: 4.9,
+        hours: '06:00 – 18:00',
+        distanceKm: 4,
+        distanceLabel: '4 km from CBD',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDLAhvaOjrdapMzMkLStyb_ksdkV_iP0VQg4xsU--6I_qC-qSnr_PJHl5fUkZa2riFBBgyyTBuRR0TCfDQSJDwqi4-WJ-54LHRPKDczjG3PYhAkLyJJus8EBBCKMkZbOpnBaUghC5UhZn-VNgwCx0BBm2IsEciMYC3rB-MADOrX5T7RSrz_v3mXWZFgDs_RKtPJSz2_26gL-QkNYe1PoKZ2-c5CgaFh4uvcWYica6Ngf1sxPvKQ4L031PUg',
+        description: 'Iconic Rift Valley soda lake sanctuary famous for black and white rhinos, Rothschild giraffes, flamingos, and Baboon Cliff.',
+        tip: 'Enter via Main Gate before 07:00 for active lion prides along the acacia shoreline and clear views from Out of Africa Lookout.',
+        mapX: 41,
+        mapY: 66,
+        saved: true
+      },
+      {
+        id: 'menengai-crater',
+        name: 'Menengai Crater',
+        category: 'Nature & Wildlife',
+        rating: 4.8,
+        hours: '06:00 – 18:30',
+        distanceKm: 10,
+        distanceLabel: '10 km north',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCESuWEB9gFAxf4tN-WPi7wq2ElZ32VYY0iZ1MO-MLuwegKshhkFj-qf5DpJSBmqacaALxIuFI0xwqqLwdsHeejHuQ2pChcE8vXUKP9J1Vuye-8bE78h8pP-1X2ad073cvZDflO8pbcVDHqgLldZJvZPy-FMXFtc4fLRQjrtxOWnIN-fG6P-zDDlMt8QXY9ytb0dp_PVxnuzwfyYOwmIolGyLB52nI1vrbSItvl5eM0xLfTl4olzwYGxWzFNIG8qw',
+        description: 'Massive dormant shield volcano with a 12 km wide caldera, geothermal vents, and panoramic views across Nakuru and Lake Bogoria.',
+        tip: 'Hire a registered KFS guide at the viewpoint gate for the descent trail to the caldera caves; carry water and sun protection.',
+        mapX: 44,
+        mapY: 22,
+        saved: true
+      },
+      {
+        id: 'lord-egerton-castle',
+        name: 'Lord Egerton Castle',
+        category: 'Attractions & Heritage',
+        rating: 4.7,
+        hours: '08:00 – 17:00',
+        distanceKm: 14,
+        distanceLabel: '14 km west (Ngata)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCZY0JRmSWYncqz16RIbdcIUH9gIcKtfpiRo8jnLWUy4wFH_IHUgEw7FF3gFlhEU2sKA_f0X2IUXWRI_L8YLJtu7kHJ_N8Rz81yCsVfV7b1yRocwK-DJrqdU8TJwCj5uK7R5FDe0ftLmKv4tcG9MV4p4TQvzX4mNtLmxUxVabA54e-qXDcKSV8CK9PawNO7rFyCJAyt4kkzk2H-VcGNtY7CmFiP3GrLQZozkN4lS_zy3VAaZqSFo6U25AwFPg',
+        description: 'Grand 1938 stone Tudor-style mansion featuring 52 rooms, dark-wood paneling, and expansive manicured lawns.',
+        tip: 'Book the guided interior tour on arrival to hear the full story of Maurice Egerton and photograph the cedar-lined ballroom.',
+        mapX: 16,
+        mapY: 46,
+        saved: false
+      },
+      {
+        id: 'hyrax-hill',
+        name: 'Hyrax Hill Museum',
+        category: 'Attractions & Heritage',
+        rating: 4.6,
+        hours: '09:30 – 18:00',
+        distanceKm: 4,
+        distanceLabel: '4 km east',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCY8NkAnn-kRvGOLFt4ZqQAxAM5YedH_LN1tqjS0N1-8hEi6Zgd5eB3nQ9Vyy339eAIV8sbBFUrCR99BuwD_pNRIDJAKX76vB91Oi2F9cEJd3xZjeVIvR7JTjpCgLJZeRfNm1HeKbPBc6Sz3FDI5zOhZ-pxBqG_qflBQAbQq9v32HhiF1CWP9oL5LUhWdPLW4IIZjG5eT9kaEqRoB7qioZuls9qHj6av1aX7Y7hwr0Q6u923AIzK55_93E',
+        description: 'Prehistoric archaeological site preserving Neolithic and Iron Age settlements, ancient Bao game boards, and a tortoise sanctuary.',
+        tip: 'Climb the rocky outcrop behind the Iron Age village for a breezy 360-degree view of Lake Nakuru and Menengai Crater.',
+        mapX: 56,
+        mapY: 42,
+        saved: false
+      },
+      {
+        id: 'kariandusi-museum',
+        name: 'Kariandusi Museum',
+        category: 'Attractions & Heritage',
+        rating: 4.5,
+        hours: '09:30 – 18:00',
+        distanceKm: 32,
+        distanceLabel: '32 km east (Gilgil)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrACjoudmNo6Eg6v5hbJ_cIJiKp1saPjOWVeXApxbFWlLlBFHIHEBji-BNWzakC7R-hE4cqS32Pnwvc75mdNEfJsLtzqkEwaV-7QogxkNSQMwpWf7Txvr7770DJqV31o05Py6O9X2Ty1vDX1axMN7D42cXxV9MNS3ntRl970shtYhvI9pICkoKcs7zfZMBk70bxKRPeJKW1rO1Rs74dQDcXYsaJJVbWUQD3Yoh1yW_cGRR-vcxl-usTruOc',
+        description: 'One of East Africa’s first Lower Paleolithic sites, showcasing obsidian hand-axes in situ beneath towering diatomite cliffs.',
+        tip: 'Pair this morning stop with Lake Elementaita just 10 minutes away; the museum trail is shaded and easy to walk.',
+        mapX: 82,
+        mapY: 60,
+        saved: false
+      },
+      {
+        id: 'lake-elementaita',
+        name: 'Lake Elementaita',
+        category: 'Nature & Wildlife',
+        rating: 4.8,
+        hours: 'Open 24h',
+        distanceKm: 28,
+        distanceLabel: '28 km southeast',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBcV6ijJQIr5D1ApIRBVAsvHSI-t0WeEO843-04S969tSdkbQIAgFllVPDTcSjwCvpfIU0vhvbHNQh0Oq-HhJZ2kkp9jY84aaW-O3-fnhWzOLqNy0fpDnI_3ML54Xigg6ZAIWkc-tkWw2s3qG4CP9gnZ0jfRITtQ-NJ7kTasenbN3HlfIQ7iINk2TErBSBzrdpEl00H9XsAmEQoNXCc51COzHX-6xuoIlOMPEyMTi8Kgc5ptGArhFdXC_-eNfjIWmc',
+        description: 'UNESCO-listed alkaline lake framed by the Sleeping Warrior volcanic ridge, hosting pelicans, flamingos, and lakeside hot springs.',
+        tip: 'Visit Kekopey Hot Springs at dawn or late afternoon when mist rises off the mineral pools and birdlife is most active.',
+        mapX: 84,
+        mapY: 80,
+        saved: false
+      },
+      {
+        id: 'taidys-nakuru-nightlife',
+        name: 'Taidy’s & Kenyatta Ave',
+        category: 'Food & Nightlife',
+        rating: 4.6,
+        hours: '11:00 – 02:00',
+        distanceKm: 1,
+        distanceLabel: '1 km (Nakuru CBD)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDInd1RaS8VtaDdB5FdtwgyXLY9i3zX9HKR6vgrxDXAsZpw2ohl5-L3PaEMyLMAAutXbAY7X7AzkbtY-FvWDshdCVX6jDmohEkHtniNIKyxAV-VK839DmTaSE6hHb4VCvFZCZq5kb7VhrrH_HOg0FpiHM-aNzB44wMBkuZOYJIvU9QFTIDwlFgPjhVz3X6wbFkZBmxSPQQKdthmmu2eRPGJCeoI7Rl9HCVW-zfBK006k8mvwYLRdrkJ5T0lVy3DZQ',
+        description: 'Nakuru’s signature evening dining and lounge strip serving charcoal-grilled nyama choma, craft cocktails, and weekend live DJs.',
+        tip: 'Arrive before 19:30 on Fridays for terrace seating; order wet-fry mbuzi choma with ugali and kachumbari.',
+        mapX: 47,
+        mapY: 40,
+        saved: false
+      },
+      {
+        id: 'sarova-woodlands',
+        name: 'Sarova Woodlands Hotel',
+        category: 'Hotels & Stays',
+        rating: 4.7,
+        hours: 'Open 24h',
+        distanceKm: 3,
+        distanceLabel: '3 km east (Milimani)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCKjeKk6mTfEi1lC_Iz-p6Hi8U4NrjQ0RcekanR51yfB7Ko-S7wK50eSs10xwp3QJS-LnNd-EZgFBF6AszXzG_jEhvxID0DtGhNNG4rD702xKbdEf0AMwdQifAklRHnsj396BIO5JIx7bGivpTf21EtMTuq_cv3dTkNIvXWfIRGZAPRx-wDyrMSCG8UhNujZSg_qyjTbKRnnnRqKOE1rZlFk7FuTRndK_qK7p8UhFhAIF5rzILWKgdsjmHiSniyrhA',
+        description: 'Lush woodland retreat in Milimani offering tranquil courtyard dining, spa treatments, and quick access to Lake Nakuru.',
+        tip: 'Non-residents can book the poolside brunch or evening courtyard dinner even without an overnight stay.',
+        mapX: 52,
+        mapY: 48,
+        saved: false
+      }
+    ];
+
+    let activeCategory = 'all';
+    let searchQuery = '';
+    let sortMode = 'featured';
+    let selectedId = 'lake-nakuru';
+
+    function getFilteredDestinations() {
+      let list = destinations.filter((d) => {
+        const matchesCat = activeCategory === 'all' || d.category === activeCategory;
+        const q = searchQuery.trim().toLowerCase();
+        const matchesQuery = !q ||
+          d.name.toLowerCase().includes(q) ||
+          d.description.toLowerCase().includes(q) ||
+          d.category.toLowerCase().includes(q) ||
+          d.tip.toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
+      });
+
+      if (sortMode === 'rating') {
+        list = [...list].sort((a, b) => b.rating - a.rating);
+      } else if (sortMode === 'distance') {
+        list = [...list].sort((a, b) => a.distanceKm - b.distanceKm);
+      }
+      return list;
+    }
+
+    function renderCards() {
+      const grid = document.getElementById('destinations-grid');
+      const summary = document.getElementById('results-summary');
+      const filtered = getFilteredDestinations();
+
+      summary.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'destination' : 'destinations'} in Nakuru${activeCategory !== 'all' ? ' · ' + activeCategory : ''}.`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 bg-surface-container-low border border-outline-variant rounded-md p-8 text-center">
+            <p class="font-headline text-headline-sm text-on-surface">No Nakuru spots match "${searchQuery}"</p>
+            <p class="font-body text-body-md text-on-surface-variant mt-1">Try clearing your search or switching back to All Nakuru.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((d) => {
+        const isSelected = d.id === selectedId;
+        return `
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            data-faro-destination="${d.id}"
+            class="flex flex-col justify-between h-full bg-surface-container-lowest border ${isSelected ? 'border-primary ring-1 ring-primary' : 'border-outline-variant'} rounded-md overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5"
+          >
+            <div>
+              <div class="relative aspect-video bg-surface-container overflow-hidden">
+                <img src="${d.image}" alt="${d.name}" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-label text-label-sm border border-outline-variant" data-design-text-token="label-sm">${d.category}</span>
+                <span class="absolute top-3 right-3 inline-flex items-center gap-1 px-2 py-1 rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">★ ${d.rating.toFixed(1)}</span>
+              </div>
+
+              <header class="p-4 pb-2">
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">${d.name}</h3>
+                <p class="font-mono text-mono-sm text-on-surface-variant mt-0.5 tabular-nums" data-design-text-token="mono-sm">${d.hours} · ${d.distanceLabel}</p>
+              </header>
+
+              <div class="px-4 pb-3">
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">${d.description}</p>
+              </div>
+            </div>
+
+            <footer class="px-4 py-3 border-t border-outline-variant bg-surface-container-low flex items-center justify-between gap-gutter-sm">
+              <button
+                type="button"
+                onclick="openDetail('${d.id}')"
+                data-faro-event="view_visitor_tips"
+                data-faro-destination="${d.id}"
+                class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:underline"
+              >
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">tips_and_updates</span>
+                <span data-design-text-token="label-md">Visitor Tip</span>
+              </button>
+
+              <div class="flex items-center gap-gutter-xs">
+                <button
+                  type="button"
+                  onclick="focusPin('${d.id}')"
+                  data-faro-event="center_on_map"
+                  data-faro-destination="${d.id}"
+                  class="px-2.5 py-1 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-sm hover:bg-surface-container"
+                >
+                  <span data-design-text-token="label-sm">On Map</span>
+                </button>
+                <button
+                  type="button"
+                  onclick="toggleSave('${d.id}')"
+                  aria-label="Save ${d.name} to trip plan"
+                  class="inline-flex items-center justify-center w-8 h-8 rounded border ${d.saved ? 'bg-primary text-on-primary border-primary' : 'bg-surface-container-lowest text-on-surface-variant border-outline-variant hover:bg-surface-container'}"
+                >
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">${d.saved ? 'bookmark' : 'bookmark_border'}</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderMap() {
+      const pinsLayer = document.getElementById('map-pins-layer');
+      const filtered = getFilteredDestinations();
+
+      pinsLayer.innerHTML = filtered.map((d) => {
+        const active = d.id === selectedId;
+        return `
+          <button
+            type="button"
+            onclick="focusPin('${d.id}')"
+            style="left: ${d.mapX}%; top: ${d.mapY}%; transform: translate(-50%, -50%);"
+            aria-label="Select ${d.name} on map"
+            class="absolute inline-flex items-center gap-1 px-2 py-1 rounded-full border transition-transform duration-state-change ease-state-change ${active ? 'bg-primary text-on-primary border-surface-container-lowest scale-110 z-20' : 'bg-surface-container-lowest text-on-surface border-outline-variant hover:scale-105 z-10'}"
+          >
+            <span class="w-2 h-2 rounded-full ${active ? 'bg-secondary-container' : 'bg-primary'}"></span>
+            <span class="font-label text-label-sm whitespace-nowrap">${d.name.split(' ')[0]}</span>
+          </button>
+        `;
+      }).join('');
+
+      const activeDest = destinations.find((d) => d.id === selectedId) || destinations[0];
+      const inspector = document.getElementById('map-inspector');
+      inspector.innerHTML = `
+        <div class="flex items-start gap-gutter-md">
+          <img src="${activeDest.image}" alt="${activeDest.name}" class="w-20 h-20 rounded object-cover shrink-0" />
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <h4 class="font-headline text-title-md text-on-surface text-balance" data-design-text-token="title-md">${activeDest.name}</h4>
+              <span class="font-mono text-mono-sm text-secondary tabular-nums">★ ${activeDest.rating.toFixed(1)}</span>
+            </div>
+            <p class="font-mono text-mono-sm text-on-surface-variant mt-0.5 tabular-nums">${activeDest.hours} · ${activeDest.distanceLabel}</p>
+            <p class="font-body text-body-md text-on-surface-variant mt-1.5 text-pretty">${activeDest.tip}</p>
+          </div>
+        </div>
+      `;
+
+      // Nearby attractions sorted by proximity to active destination
+      const nearby = destinations
+        .filter((d) => d.id !== activeDest.id)
+        .sort((a, b) => Math.abs(a.distanceKm - activeDest.distanceKm) - Math.abs(b.distanceKm - activeDest.distanceKm))
+        .slice(0, 3);
+
+      document.getElementById('nearby-list').innerHTML = nearby.map((n) => `
+        <li>
+          <button
+            type="button"
+            onclick="focusPin('${n.id}')"
+            class="w-full flex items-center justify-between gap-gutter-sm p-2.5 rounded border border-outline-variant bg-surface-container-low hover:bg-surface-container text-left transition-colors duration-state-change"
+          >
+            <div>
+              <p class="font-label text-label-md text-on-surface">${n.name}</p>
+              <p class="font-mono text-mono-sm text-on-surface-variant">${n.category}</p>
+            </div>
+            <span class="font-mono text-mono-sm text-primary tabular-nums">${n.distanceLabel}</span>
+          </button>
+        </li>
+      `).join('');
+    }
+
+    function focusPin(id) {
+      selectedId = id;
+      window.NakVegasTelemetry.track('map_pin_click', { destination_id: id });
+      renderCards();
+      renderMap();
+    }
+
+    function toggleSave(id) {
+      const target = destinations.find((d) => d.id === id);
+      if (!target) return;
+      target.saved = !target.saved;
+      const count = destinations.filter((d) => d.saved).length;
+      document.getElementById('saved-count').textContent = count;
+      window.NakVegasTelemetry.track('itinerary_toggle', { destination_id: id, saved: target.saved });
+      renderCards();
+    }
+
+    function openDetail(id) {
+      const d = destinations.find((x) => x.id === id);
+      if (!d) return;
+      document.getElementById('modal-img').src = d.image;
+      document.getElementById('modal-img').alt = d.name;
+      document.getElementById('modal-category').textContent = d.category;
+      document.getElementById('modal-title').textContent = d.name;
+      document.getElementById('modal-meta').textContent = `${d.hours} · ${d.distanceLabel}`;
+      document.getElementById('modal-rating').textContent = `★ ${d.rating.toFixed(1)}`;
+      document.getElementById('modal-desc').textContent = d.description;
+      document.getElementById('modal-tip').textContent = d.tip;
+      document.getElementById('detail-modal').classList.remove('hidden');
+      window.NakVegasTelemetry.track('destination_detail_open', { destination_id: id });
+    }
+
+    function selectItinerary(name) {
+      window.NakVegasTelemetry.track('itinerary_explore', { itinerary: name });
+      const searchEl = document.getElementById('destination-search');
+      if (name.includes('Dawn')) {
+        activeCategory = 'Nature & Wildlife';
+      } else if (name.includes('Castles')) {
+        activeCategory = 'Attractions & Heritage';
+      } else {
+        activeCategory = 'Food & Nightlife';
+      }
+      searchEl.value = '';
+      searchQuery = '';
+      syncFilterChips();
+      renderCards();
+      renderMap();
+      window.scrollTo({ top: 380, behavior: 'smooth' });
+    }
+
+    function syncFilterChips() {
+      document.querySelectorAll('.filter-chip').forEach((btn) => {
+        const isMatch = btn.dataset.filter === activeCategory;
+        btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+        if (isMatch) {
+          btn.className = 'filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+        } else {
+          btn.className = 'filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container';
+        }
+      });
+    }
+
+    // Event Listeners
+    document.querySelectorAll('.filter-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.filter;
+        window.NakVegasTelemetry.track('filter_change', { category: activeCategory });
+        syncFilterChips();
+        renderCards();
+        renderMap();
+      });
+    });
+
+    document.getElementById('destination-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      window.NakVegasTelemetry.track('search_input', { query_length: searchQuery.length });
+      renderCards();
+      renderMap();
+    });
+
+    document.getElementById('hero-search-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      window.NakVegasTelemetry.track('search_submit', { query: searchQuery });
+      renderCards();
+      renderMap();
+    });
+
+    document.getElementById('sort-select').addEventListener('change', (e) => {
+      sortMode = e.target.value;
+      window.NakVegasTelemetry.track('sort_change', { sort: sortMode });
+      renderCards();
+    });
+
+    document.getElementById('modal-close').addEventListener('click', () => {
+      document.getElementById('detail-modal').classList.add('hidden');
+    });
+
+    document.getElementById('detail-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'detail-modal') {
+        document.getElementById('detail-modal').classList.add('hidden');
+      }
+    });
+
+    document.getElementById('mobile-nav-toggle').addEventListener('click', () => {
+      const menu = document.getElementById('mobile-nav-menu');
+      const btn = document.getElementById('mobile-nav-toggle');
+      const isHidden = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    });
+
+    // Initial render
+    window.NakVegasTelemetry.track('page_view', { page: 'explore' });
+    renderCards();
+    renderMap();
+  </script>
+
+
+</body></html>

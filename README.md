@@ -2,11 +2,11 @@
 
 A responsive, mobile-first tourism discovery web application for **Nakuru, Kenya**, built with React, TypeScript, Tailwind CSS, and Express, ready for deployment on **Google Cloud Run** and Real User Monitoring (RUM) observability with **Grafana Faro**.
 
-## Nak Vegas
+## [Nak Vegas](https://nak-vegas.ai.studio)
 
-_Paste or upload your screenshot of the **Nak Vegas** app below:_
+[![Nak Vegas Application Screenshot](./src/assets/images/nak_vegas_screenshot_1796299004992.jpg)](https://nak-vegas.ai.studio)
 
-<!-- ![Nak Vegas Application Screenshot](./docs/screenshots/nak-vegas-app.png) -->
+Live App: [Naks Vegas](https://nak-vegas.ai.studio)
 
 ---
 

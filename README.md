@@ -74,7 +74,8 @@ VITE_FARO_ENVIRONMENT="production"
 
 #### Grafana Faro Dashboard Screenshot
 
-_Paste or upload your screenshot of the **Grafana Faro** dashboard observing **Nak Vegas** below:_
+<img width="2555" height="1303" alt="image" src="https://github.com/user-attachments/assets/75d407c1-9652-4f2a-a5f6-a065a523f8aa" />
+
 
 <!-- ![Nak Vegas Grafana Faro Dashboard](./docs/screenshots/nak-vegas-faro-dashboard.png) -->
 
